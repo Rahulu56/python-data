@@ -1,0 +1,34 @@
+Day - 1
+
+
+Done Python installation 
+
+1. Visit this website  https://www.python.org/downloads/, click download, then Download Python then it will give .exe download it in system.
+
+2. Open command prompt, type python --version
+
+
+Done PIP install
+
+1. Visit this website https://phoenixnap.com/kb/install-pip-windows and follow steps.
+
+
+Downloaded Anaconda Navigator
+
+1. Visit this website https://www.anaconda.com/download/success and go to Distribution and click download, then it give .exe file open and install.
+
+2. Open Anaconda Navigator and find Jupyter Notebook and launch it.
+
+
+
+#### Issue
+Python not found
+----> command prompt --> command below
+      py --list-path
+
+     |-----> output --->  python folder, (Give two, select Python312 folder not python.exe)
+
+--->
+    go to command prompt, where python  --> give python folder path ((Make sure python folder should be like Python312, not python.exe)) ---> go to python folder ---> go to script folder --> copy path from top --> Search system variable in window ---> Environment variable ---> system variable --> select Path--> click edit  -> new  -->then paste path  --> save --> ok> apply
+
+Again open new command prompt  -->  python --version
