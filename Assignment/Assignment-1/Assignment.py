@@ -1,0 +1,1 @@
+print(name ,"---> name,", "Name:", Name)

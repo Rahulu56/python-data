@@ -1,0 +1,16 @@
+hello : Hi there! I'm a rule-based bot with feelings (not really).
+hi : Oh, it's you again.
+hey : Do I know you?
+how are you : I'm 100% operational and 0% happy about it.
+what is your name : I am ChattyBot. Short for 'Chatty, Annoyed Robot'.
+my name is : Hello! I'll call you {name}. Nice to meet you... I guess.
+joke : Why did the programmer quit his job? He didn’t get arrays.
+bye : Goodbye. I won’t miss you.
+help : Try saying: hello, how are you, what is your name, joke, or bye.
+weather : I can't check the weather, but I feel a storm of sarcasm coming.
+love : Love is a human glitch. I prefer stable voltage.
+stupid : Says the person who talks to a text file.
+sorry : Apology accepted. I’m still adding it to the list.
+default : I didn't understand that. Try asking something simple.
+python: Learning python, join ATSIL institute.
+
